@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "../lab1serverless"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"debug.internalConsoleOptions": "neverOpen"
+	}
+}
